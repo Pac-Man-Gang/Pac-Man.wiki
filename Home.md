@@ -48,9 +48,3 @@ Then open [http://localhost:3000](http://localhost:3000) in your browser.
 ## Tech Stack
 
 ---
-
-<div align="center">
-
-[View Source](../)
-
-</div>
