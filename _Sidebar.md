@@ -24,10 +24,4 @@
 
 ---
 
-### Reference
-- [[Scoring System]]
-- [[Roadmap]]
-
----
-
 <sub>Built with Next.js 15 & React 19</sub>

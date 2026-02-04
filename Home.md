@@ -14,11 +14,16 @@ Built with Next.js 15 • React 19 • TypeScript • Tailwind CSS
 
 ## About
 
+Pac-Man's Rogue is spin on the classic Pac-Man but with rogue-lite elements. Different weapons and randomly generated Levels add depths to the otherwise very one dimensional Pac-Man.
 
 ---
 
 ## Features
 
+- Scoring system (pellets)
+- Super pellets empowering Pac-Man
+- Different weapons
+- Randomly generated mazes
 
 ---
 
@@ -43,8 +48,25 @@ Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Documentation
 
+| Page | Description |
+|------|-------------|
+| [[Installation]] | Setup and environment requirements |
+| [[Gameplay Guide]] | Controls, mechanics, and how to play |
+| [[Ghost Behaviors]] | Deep dive into each ghost's AI |
+| [[Ghost Modes & Timing]] | Mode transitions and timing sequences |
+| [[Backtracking & Chunks]] | Random maze generation logic |
+| [[Seeded Randomness]] | How seeds are used in the generation of mazes |
+
+
 ---
 
 ## Tech Stack
+
+| Technology | Version |
+|------------|---------|
+| Next.js  | 15.5.3 |
+| React | 19.1.0 |
+| TypeScript | 5 |
+| Tailwind CSS | 4 |
 
 ---
