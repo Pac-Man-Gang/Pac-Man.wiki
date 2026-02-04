@@ -4,7 +4,7 @@
 
 [[Home]] • [[Installation]] • [[Gameplay Guide]] • [[Ghost Behaviors]]
 
-[[View Source](../)
+[View Source](../)
 
 ---
 
