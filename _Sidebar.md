@@ -1,30 +1,30 @@
-# 🎮 Pac-Man Wiki
+# Pac-Man Wiki
 
 **[[Home]]**
 
 ---
 
-### 🚀 Getting Started
+### Getting Started
 - [[Installation]]
 - [[Gameplay Guide]]
 - [[Controls]]
+- [[Dev-Tools]]
 
 ---
 
-### 👻 Ghost System
+### Ghost System
 - [[Ghost Behaviors]]
 - [[Ghost Modes & Timing]]
 
 ---
 
-### 🛠️ Contributing
-- [[Architecture]]
-- [[Contributing Guidelines]]
-- [[Developer Tools]]
+### Custom Map Generation System
+- [[Backtracking & Chunks]]
+- [[Seeded Randomness]]
 
 ---
 
-### 📚 Reference
+### Reference
 - [[Scoring System]]
 - [[Roadmap]]
 
