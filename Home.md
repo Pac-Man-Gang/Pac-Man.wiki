@@ -51,6 +51,6 @@ Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
 <div align="center">
 
-[[Contributing Guidelines]] • [Report Bug](../issues/new) • [View Source](../)
+[View Source](../)
 
 </div>
