@@ -1,6 +1,6 @@
 <div align="center">
 
-# Pac-Man
+# Pac-Man's Rogue
 
 **A modern web-based rogue-lite of the arcade-classic**
 
