@@ -14,7 +14,7 @@ Built with Next.js 15 • React 19 • TypeScript • Tailwind CSS
 
 ## About
 
-Pac-Man's Rogue is spin on the classic Pac-Man but with rogue-lite elements. Different weapons and randomly generated Levels add depths to the otherwise very one dimensional Pac-Man.
+Pac-Man's Rogue is spin on the classic Pac-Man but with rogue-lite elements. Different weapons and randomly generated Levels add depth to the otherwise very one dimensional Pac-Man.
 
 ---
 
@@ -23,6 +23,8 @@ Pac-Man's Rogue is spin on the classic Pac-Man but with rogue-lite elements. Dif
 - Scoring system (pellets)
 - Super pellets empowering Pac-Man
 - Different weapons
+- Roguelite mechanics
+- Levels / Stages
 - Randomly generated mazes
 
 ---
@@ -67,6 +69,5 @@ Then open [http://localhost:3000](http://localhost:3000) in your browser.
 | Next.js  | 15.5.3 |
 | React | 19.1.0 |
 | TypeScript | 5 |
-| Tailwind CSS | 4 |
 
 ---
